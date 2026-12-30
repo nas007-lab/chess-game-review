@@ -32,3 +32,7 @@ For unit tests, run `node test-rating.cjs`, `node test-grading.cjs` and `node te
 ## Licenses and credits
 
 The original application source is made available for inspection; no blanket open-source or commercial-use grant is applied to third-party assets. The distributed artwork includes noncommercial-only material. See [third-party notices](THIRD_PARTY_NOTICES.md) before reuse. Stockfish is an independent GPLv3 UCI subprocess, with license and upstream source included. No Chess.com artwork or proprietary engine is bundled.
+
+## AI-assisted development
+
+Developed under human direction with AI assistance from OpenAI ChatGPT and Codex. Project design, decisions and release approval remain human-led.
