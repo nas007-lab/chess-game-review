@@ -1,0 +1,50 @@
+[
+  {
+    "target": 800,
+    "uciElo": 1320,
+    "search": "go depth 2",
+    "move": "d8e7"
+  },
+  {
+    "target": 1200,
+    "uciElo": 1320,
+    "search": "go depth 5",
+    "move": "g8f6"
+  },
+  {
+    "target": 1600,
+    "uciElo": 1600,
+    "search": "go movetime 2200",
+    "move": "b8c6"
+  },
+  {
+    "target": 2000,
+    "uciElo": 2000,
+    "search": "go movetime 2200",
+    "move": "g8f6"
+  },
+  {
+    "target": 2200,
+    "uciElo": 2200,
+    "search": "go movetime 2200",
+    "move": "d7d6"
+  },
+  {
+    "target": 2300,
+    "uciElo": 2300,
+    "search": "go movetime 2200",
+    "move": "b8c6"
+  },
+  {
+    "target": 2400,
+    "uciElo": 2400,
+    "search": "go movetime 2200",
+    "move": "b8c6"
+  },
+  {
+    "target": 2500,
+    "uciElo": 2500,
+    "search": "go movetime 2200",
+    "move": "g8f6"
+  }
+]

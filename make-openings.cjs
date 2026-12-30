@@ -1,0 +1,3 @@
+const fs=require('fs');const {Chess}=require('./engine/package/dist/cjs/chess.js');let map={};
+for(const file of ['a','b','c','d','e']){let path='engine/'+file+'.tsv';if(!fs.existsSync(path))continue;for(let row of fs.readFileSync(path,'utf8').trim().split('\n').slice(1)){let [eco,name,pgn]=row.split('\t');try{let c=new Chess();c.loadPgn(pgn);const hist=c.history({verbose:true});for(let i=0;i<hist.length;i++){let f=hist[i].after.split(' ').slice(0,4).join(' ');if(!map[f]||i===hist.length-1)map[f]=[eco,name]}}catch{}}}
+fs.writeFileSync('app/assets/openings.js','window.OPENINGS='+JSON.stringify(map)+';');console.log(Object.keys(map).length+' opening positions');

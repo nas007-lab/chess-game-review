@@ -1,0 +1,14 @@
+const assert=require('assert');const {gamePerformance}=require('./app/assets/performance.js');
+const move=loss=>({loss,grade:'Good',second:{cp:20},best:{cp:30}});
+let strong=Array.from({length:20},()=>move(.004)),weak=Array.from({length:20},()=>move(.19));
+const a=gamePerformance(1200,strong),b=gamePerformance(1200,weak);
+assert(a.rating>1200&&b.rating<1200);assert(a.rating>b.rating);
+assert.equal(gamePerformance(1200,[{loss:0,grade:'Book'}]).rating,null);
+assert.equal(gamePerformance(1200,[]).rating,null);
+assert(gamePerformance(1200,[move(.03)]).confidence==='low');
+assert(gamePerformance(NaN,strong).known===false);
+assert(gamePerformance(2200,strong).rating>=gamePerformance(1200,strong).rating);
+let forced=Array.from({length:15},()=>({loss:0,grade:'Best',best:{cp:200}}));
+assert(gamePerformance(1200,forced).rating<a.rating);
+assert(a.rating%50===0&&b.rating%50===0);
+console.log('PASS performance rating responds to move quality, respects anchor, excludes book, downweights forced, shrinks short games');

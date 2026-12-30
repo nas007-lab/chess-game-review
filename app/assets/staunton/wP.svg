@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img">
+<title>White P — Chess Game Review matte set</title>
+<g stroke="#444944" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">
+<path fill="#faf9f2" d="M50 9 C61 9 69 17 69 28 C69 38 62 45 58 47 C61 53 69 54 68 60 L62 64 C63 71 72 77 78 82 L22 82 C28 77 37 71 38 64 L32 60 C31 54 39 53 42 47 C36 43 31 36 31 28 C31 17 39 9 50 9Z"/>
+<path d="M56 12 Q69 19 67 31 Q66 40 56 46 L62 53 L67 58 L60 63 Q62 73 73 80 H58 Q50 71 52 62 L56 57 Q48 51 49 46 Q61 37 56 12Z" fill="#d3d5ca" stroke="none"/>
+<path d="M42 47 Q50 50 58 47 M38 64 H62" fill="none" stroke="#444944" stroke-width="2.2"/>
+<path d="M27 78 Q23 78 20 82 L17 90 V94 H83 V90 L80 82 Q77 78 73 78Z" fill="#faf9f2"/>
+<path d="M21 88 H79 L82 94 H18Z" fill="#d3d5ca" stroke="none"/>
+<path d="M25 81 H75" stroke="#ffffff" stroke-width="1.7" fill="none" opacity=".8"/>
+<path d="M17 94 H83" fill="none" stroke="#444944" stroke-width="2.8"/>
+</g></svg>

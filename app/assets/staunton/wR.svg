@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img">
+<title>White R — Chess Game Review matte set</title>
+<g stroke="#444944" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">
+<path fill="#faf9f2" d="M18 10 H34 V22 H42 V10 H58 V22 H66 V10 H82 L80 30 Q80 37 70 40 L66 42 Q67 60 76 80 H24 Q33 60 34 42 L30 40 Q20 37 20 30Z"/>
+<path d="M66 41 L75 80 H55 Q59 58 56 43 Q63 40 66 41Z" fill="#d3d5ca" stroke="none"/><path d="M72 12 H80 L78 31 Q77 36 68 38 H61 Q68 31 68 24 H72Z" fill="#d3d5ca" stroke="none"/>
+<path d="M29 40 Q50 44 71 40 M34 46 H66" fill="none" stroke="#444944" stroke-width="2.2"/>
+<path d="M27 78 Q23 78 20 82 L17 90 V94 H83 V90 L80 82 Q77 78 73 78Z" fill="#faf9f2"/>
+<path d="M21 88 H79 L82 94 H18Z" fill="#d3d5ca" stroke="none"/>
+<path d="M25 81 H75" stroke="#ffffff" stroke-width="1.7" fill="none" opacity=".8"/>
+<path d="M17 94 H83" fill="none" stroke="#444944" stroke-width="2.8"/>
+</g></svg>

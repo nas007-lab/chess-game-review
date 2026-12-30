@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),P=require('./app/assets/premove.js');
+const sandbox={window:{},exports:{}};vm.createContext(sandbox);vm.runInContext(fs.readFileSync('app/assets/chess.js','utf8'),sandbox);const Chess=sandbox.window.Chess??sandbox.exports.Chess;
+const g=new Chess();g.move('e4');
+let pos=P.copyPosition(g);assert.ok(P.targets(pos,'g1','w').includes('f3'));assert.ok(P.targets(pos,'e4','w').includes('d5'));assert.ok(!P.targets(pos,'a1','w').includes('a4'));
+const chain=[{from:'g1',to:'f3',type:'n'},{from:'f1',to:'c4',type:'b'}];pos=P.project(g,chain,'w');assert.equal(pos.f3.type,'n');assert.equal(pos.c4.type,'b');assert.equal(g.get('g1').type,'n');
+g.move('e5');assert.ok(g.move({from:chain[0].from,to:chain[0].to}));assert.equal(g.turn(),'b');g.move('Nc6');assert.ok(g.move({from:chain[1].from,to:chain[1].to}));assert.equal(g.turn(),'b');
+const bad=new Chess();bad.move('e4');bad.move('a6');assert.throws(()=>bad.move({from:'e4',to:'d5'}));assert.equal(bad.get('e4').type,'p');
+const castle=new Chess('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1');pos=P.project(castle,[{from:'e1',to:'g1',type:'k'}],'w');assert.equal(pos.g1.type,'k');assert.equal(pos.f1.type,'r');
+const promotion=new Chess('7k/P7/8/8/8/8/8/7K w - - 0 1');pos=P.project(promotion,[{from:'a7',to:'a8',type:'p',promotion:'n'}],'w');assert.equal(pos.a8.type,'n');
+console.log('PASS speculative projection, two successive premoves, illegal actual move rejection, projected castle/promotion, no mutation of original game.');

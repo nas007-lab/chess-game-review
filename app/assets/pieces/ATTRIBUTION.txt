@@ -1,0 +1,1 @@
+Classic chess pieces by Colin M. L. Burnett (Cburnett), GPLv2 or later per Lichess COPYING.md: https://github.com/lichess-org/lila/blob/master/COPYING.md. Unmodified SVG assets: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett. Source SVGs included in this folder.

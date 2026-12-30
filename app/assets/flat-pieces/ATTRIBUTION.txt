@@ -1,0 +1,9 @@
+Staunty chess piece artwork by sadsnake1.
+Source: https://github.com/lichess-org/lila/tree/master/public/piece/staunty
+License attribution: https://github.com/lichess-org/lila/blob/master/COPYING.md
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+The unchanged original SVGs are included in original/. Chess Game Review modifies only
+their fill/stroke palette, outline weight and shading opacity to suit the matte board. The recolored SVGs retain
+the same CC BY-NC-SA 4.0 license. Personal non-commercial use only.
+No Chess.com images, traced pieces, branding, or design assets are included.

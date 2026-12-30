@@ -1,0 +1,4 @@
+Cardinal pieces by sadsnake1, CC BY-NC-SA 4.0.
+Source: https://github.com/lichess-org/lila/tree/master/public/piece/cardinal
+License attribution: https://github.com/lichess-org/lila/blob/master/COPYING.md
+Original SVGs retained. Generated inline version removes shadow filters and namespaces local SVG identifiers for crisp display.

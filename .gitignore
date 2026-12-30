@@ -1,0 +1,17 @@
+build/
+testdeps/
+node_modules/
+app/lib/
+engine/android.tgz
+engine/stockfish/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*signing-password*
+*private-signing*
+.env
+.env.*
+*.log
+release-signing*

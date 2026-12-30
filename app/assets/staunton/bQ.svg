@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img">
+<title>Black Q — Chess Game Review matte set</title>
+<g stroke="#27292a" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">
+<path fill="#555656" d="M13 30 Q8 21 14 17 Q22 11 26 19 Q28 23 25 28 L37 46 L42 22 Q35 17 38 10 Q40 4 47 5 Q54 6 55 12 Q56 18 51 22 L57 45 L69 25 Q64 19 68 13 Q73 7 79 11 Q86 16 81 23 L71 49 L86 31 Q82 25 86 21 Q93 15 97 23 Q99 29 92 34 L76 77 H24 L8 35 Q5 29 9 25Z"/>
+<path d="M91 34 L76 77 H58 L70 49 L82 19 Q86 19 81 25 L71 49 L86 31Z" fill="#3c3d3f" stroke="none"/><path d="M50 24 L57 45 L49 63 L43 44Z" fill="#3c3d3f" stroke="none"/>
+<path d="M24 70 Q50 65 76 70 M23 77 H77" fill="none" stroke="#27292a" stroke-width="2.4"/>
+<path d="M27 78 Q23 78 20 82 L17 90 V94 H83 V90 L80 82 Q77 78 73 78Z" fill="#555656"/>
+<path d="M21 88 H79 L82 94 H18Z" fill="#3c3d3f" stroke="none"/>
+<path d="M25 81 H75" stroke="#707273" stroke-width="1.7" fill="none" opacity=".8"/>
+<path d="M17 94 H83" fill="none" stroke="#27292a" stroke-width="2.8"/>
+</g></svg>

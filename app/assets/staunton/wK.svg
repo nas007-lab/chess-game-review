@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img">
+<title>White K — Chess Game Review matte set</title>
+<g stroke="#444944" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.2">
+<path fill="#faf9f2" d="M44 4 H56 V15 H67 V26 H56 V34 Q68 24 80 32 Q92 41 85 56 L68 79 H32 L15 56 Q8 41 20 32 Q32 24 44 34 V26 H33 V15 H44Z"/>
+<path d="M65 35 Q77 29 83 39 Q87 48 78 62 L67 78 H56 L65 60 Q75 43 65 35Z" fill="#d3d5ca" stroke="none"/><path d="M50 6 H54 V17 H65 V24 H54 V35 L50 40Z" fill="#d3d5ca" stroke="none"/>
+<path d="M50 34 V65 M25 43 Q30 37 39 44 M75 43 Q70 37 61 44 M30 75 Q50 70 70 75" stroke="#444944" fill="none" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M27 78 Q23 78 20 82 L17 90 V94 H83 V90 L80 82 Q77 78 73 78Z" fill="#faf9f2"/>
+<path d="M21 88 H79 L82 94 H18Z" fill="#d3d5ca" stroke="none"/>
+<path d="M25 81 H75" stroke="#ffffff" stroke-width="1.7" fill="none" opacity=".8"/>
+<path d="M17 94 H83" fill="none" stroke="#444944" stroke-width="2.8"/>
+</g></svg>
