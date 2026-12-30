@@ -4,6 +4,18 @@
 
 Chess Game Review is an independent Android app that runs Stockfish 19 directly on your device. It retrieves completed public Chess.com games through the documented read-only archive API, or imports completed PGNs. It is not affiliated with or endorsed by Chess.com.
 
+## Screenshots
+
+Actual app-interface captures using the built-in demonstration game and simulated local-play test fixture. No personal games or account information.
+
+<p>
+  <img src="screenshots/review-summary.png" width="245" alt="Completed demo game review summary" />
+  <img src="screenshots/move-review.png" width="245" alt="Move-by-move review with local engine evaluation" />
+  <img src="screenshots/engine-play.png" width="245" alt="Offline chess game with Stockfish on a walnut board" />
+</p>
+
+Review results · Move-by-move review · Offline engine play
+
 ## Download
 
 The free, noncommercial **v1.9** release supports Android 10+ (API 29) on ARM64 devices. Download the signed APK from the repository's Releases page. A new installation starts with an empty archive and no configured account. Android may ask permission to install from your download source.
