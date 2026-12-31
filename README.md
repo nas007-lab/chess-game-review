@@ -1,8 +1,20 @@
 # Chess Game Review
 
-**Offline chess game review and engine play for Android.**
+Review completed Chess.com or PGN games on Android with Stockfish 19 running locally. Study move classifications, accuracy and estimated game ratings, then practice against the engine without a subscription or cloud analysis.
+
+**[↓ Download v1.9](https://github.com/nas007-lab/chess-game-review/releases/download/v1.9/Chess-Game-Review-1.9.apk)** · [Release notes](https://github.com/nas007-lab/chess-game-review/releases/tag/v1.9) · [SHA-256 checksums](https://github.com/nas007-lab/chess-game-review/releases/download/v1.9/SHA256SUMS.txt)
+
+Android 10+ · ARM64 · signed APK
+
+[![Chess Game Review: Stockfish 19 and two demonstration game-review screens](screenshots/share-card.png)](https://github.com/nas007-lab/chess-game-review/releases/tag/v1.9)
 
 Chess Game Review is an independent Android app that runs Stockfish 19 directly on your device. It retrieves completed public Chess.com games through the documented read-only archive API, or imports completed PGNs. It is not affiliated with or endorsed by Chess.com.
+
+## Quick start
+
+1. Install the APK.
+2. Import a completed PGN or enter a public Chess.com username to fetch finished games.
+3. Choose a game and run review, or play against Stockfish offline.
 
 ## Screenshots
 
@@ -48,3 +60,17 @@ The original application source is made available for inspection; no blanket ope
 ## AI-assisted development
 
 Developed under human direction with AI assistance from OpenAI ChatGPT and Codex. Project design, decisions and release approval remain human-led.
+
+## Frequently asked questions
+
+**Do I need a Chess.com login or subscription?** No. Public games can be retrieved using a username. A completed PGN works without an account.
+
+**Does it work offline?** Review and engine play run on the device; importing from the public Chess.com archive requires an internet connection.
+
+**Are the move ratings identical to Chess.com?** No. This independent app uses its own grading and rating estimates.
+
+## Feedback and related apps
+
+If the app is useful, consider starring it on GitHub so other people can find it. [Report a reproducible bug or suggest an improvement](https://github.com/nas007-lab/chess-game-review/issues/new/choose). Please omit private links, account names, serial numbers and personal files from reports.
+
+Other projects: [Watt](https://github.com/nas007-lab/watt) · [Android to Windows Backup](https://github.com/nas007-lab/android-to-windows-backup).
